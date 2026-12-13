@@ -1,0 +1,11 @@
+# File rác của macOS
+.DS_Store
+
+# File rác của Windows
+Thumbs.db
+
+# Cấu hình riêng của VS Code
+.vscode/
+
+# Thư viện Node.js
+node_modules/
