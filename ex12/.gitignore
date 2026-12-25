@@ -1,0 +1,17 @@
+# File rác của macOS
+.DS_Store
+
+# File rác của Windows
+Thumbs.db
+
+# Cấu hình riêng của VS Code
+.vscode/
+
+# Thư viện Node.js
+node_modules/
+
+# Thư mục chứa sản phẩm sau khi build
+dist/
+
+# File chứa thông tin cấu hình riêng
+.env
