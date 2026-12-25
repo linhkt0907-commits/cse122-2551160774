@@ -9,3 +9,9 @@ Thumbs.db
 
 # Thư viện Node.js
 node_modules/
+
+# Thư mục chứa sản phẩm sau khi build
+dist/
+
+# File chứa thông tin cấu hình riêng
+.env
