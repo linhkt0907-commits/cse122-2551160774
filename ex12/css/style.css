@@ -1,0 +1,157 @@
+*{
+    box-sizing: boder-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f7f9;
+    margin: 0;
+    padding: 20px;  
+}
+
+.khung-bai{
+    width: 100%;
+    max-width: 730px;
+    margin: 0 auto;
+    padding: 34px;
+    background-color: #ffffff;
+    box-shadow: rgba(255,255,255,0.94);
+    border-radius: 10px;
+}
+
+.to-lich{
+    border: 1px solid #ccc;
+    background: #FFFFFF;
+    border-radius: 12px;
+    padding: 26px 10px;
+    text-align: center;
+}
+
+.nam {
+    color: #C62828;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.thang {
+    color: #1565C0;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 4px;
+}
+
+.ngay {
+    color: #C62828;
+    font-size: 52px;
+    font-weight: bold;
+    margin: 12px 0 2px;
+}
+
+.thu {
+    color: #1565C0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.chao{
+    font-style:italic; 
+    margin:16px 0;
+    color: #C62828;
+    font-size: 17px;
+    font-style: italic;
+    font-weight: bold;
+    text-align: center;
+}
+
+#form-lich{
+    border:2px solid #1565C0;
+    border-radius: 8px;
+    display: flex;
+    gap: 10px; 
+    align-items: center;
+    justify-content:center;
+    padding: 30px;
+}
+
+.nhom-nhap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    flex: 1;
+}
+
+.nhom-nhap label {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.nhom-nhap input {
+    width: 100%;
+    max-width: 110px;
+    height: 42px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 18px;
+    outline: none;
+}
+
+/* Hiệu ứng khi chọn ô nhập */
+.nhom-nhap input:focus {
+    border-color: #1565C0;
+    box-shadow: 0 0 4px rgba(21, 101, 192, 0.3);
+}
+
+/* 6. Nút In lịch */
+button {
+    width: 94px;
+    min-height: 70px;
+    padding: 10px;
+    background-color: #607D8B;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+/* Hiệu ứng khi di chuột vào nút */
+button:hover {
+    background-color: #455A64;
+}
+
+@media (max-width: 550px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .khung-bai {
+        padding: 20px 14px;
+    }
+
+    #form-lich {
+        flex-wrap: wrap;
+        gap: 15px 8px;
+        padding: 18px 10px;
+    }
+
+    .nhom-nhap {
+        min-width: 65px;
+    }
+
+    .nhom-nhap input {
+        max-width: 85px;
+    }
+
+    button {
+        width: 100%;
+        min-height: 45px;
+        margin: 5px 0 0;
+    }
+
+    .ngay {
+        font-size: 46px;
+    }
+}
