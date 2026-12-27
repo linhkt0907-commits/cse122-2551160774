@@ -1,0 +1,17 @@
+/* Bootstrap 6 (CDN) đảm nhiệm hệ thống giao diện; tệp này chỉ thêm vài tinh chỉnh nhỏ. */
+
+/* 3 ảnh trong thẻ card luôn cao bằng nhau */
+.card-img-top {
+  height: 180px;
+  object-fit: cover;
+}
+
+.navbar-brand {
+  letter-spacing: 0.3px;
+}
+
+@media (max-width: 767.98px) {
+  .card-img-top {
+    height: 200px;
+  }
+}
