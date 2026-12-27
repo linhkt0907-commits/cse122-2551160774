@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Minh họa chuyển đổi giao diện Sáng / Tối bằng biến CSS, nút gạt JavaScript và hiệu ứng chuyển màu mượt." />
+  <title>Chế độ Tối / Sáng với CSS Variables</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="theme-page">
+    <header class="top-bar">
+      <h1>Chế độ Tối / Sáng</h1>
+      <button type="button" id="themeToggle" class="toggle-switch" role="switch" aria-checked="false" aria-label="Bật chế độ tối"></button>
+    </header>
+
+    <section class="cards" aria-label="Nội dung minh họa">
+      <article class="info-card">
+        <h2>Giải thích nguyên lý Biến CSS</h2>
+        <p>Biến CSS (Custom Properties) cho phép lưu bảng màu tại một nơi duy nhất là <code>:root</code>. Mọi thành phần chỉ cần gọi <code>var(--bg)</code>, <code>var(--text)</code>… nên khi đổi giao diện chỉ phải khai báo lại các biến này.</p>
+      </article>
+
+      <article class="info-card">
+        <h2>Chuyển đổi bằng JavaScript</h2>
+        <p>Một đoạn JavaScript nhỏ lắng nghe sự kiện <code>click</code> trên nút gạt, sau đó bật hoặc tắt lớp <code>dark</code> trên <code>&lt;body&gt;</code>. Khi lớp này xuất hiện, bộ biến màu cho chế độ Tối sẽ ghi đè lên bộ biến mặc định.</p>
+      </article>
+
+      <article class="info-card">
+        <h2>Chuyển màu mượt</h2>
+        <p>Thuộc tính <code>transition</code> giúp màu nền, màu chữ và màu viền chuyển đổi từ từ trong 0,3 giây, tạo cảm giác mềm mại chứ không bị giật cục khi đổi chế độ.</p>
+      </article>
+    </section>
+
+    <p id="themeStatus" class="status-line" aria-live="polite">Chế độ hiện tại: Sáng</p>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
