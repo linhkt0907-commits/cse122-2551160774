@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Phòng thí nghiệm hiệu ứng ảnh với 13 hiệu ứng CSS3 Filter, Transform và SVG Filter, kèm chữ ánh kim Special For You." />
+  <title>Phòng thí nghiệm hiệu ứng ảnh – CSS3 &amp; SVG Filter</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="lab">
+    <header class="lab-header">
+      <h1>Phòng thí nghiệm hiệu ứng ảnh</h1>
+      <p>Thử nghiệm 13 hiệu ứng bằng CSS3 Filter, Transform và SVG Filter.</p>
+    </header>
+
+    <section class="stage" aria-label="Khung trưng bày ảnh">
+      <figure class="photo-frame">
+        <img id="effectImage" class="effect-image fx-gray" src="images/hoahong.gif" alt="Ảnh bông hoa hồng đỏ đang được áp dụng hiệu ứng" width="420" height="280" />
+      </figure>
+      <p class="art-title">Special For You</p>
+    </section>
+
+    <div class="control-bar" role="group" aria-label="Chọn hiệu ứng cho ảnh">
+      <button type="button" class="effect-btn is-active" data-effect="gray" aria-pressed="true">Gray</button>
+      <button type="button" class="effect-btn" data-effect="xray" aria-pressed="false">Xray</button>
+      <button type="button" class="effect-btn" data-effect="invert" aria-pressed="false">Invert</button>
+      <button type="button" class="effect-btn" data-effect="flip-h" aria-pressed="false">Flip H</button>
+      <button type="button" class="effect-btn" data-effect="flip-v" aria-pressed="false">FlipV</button>
+      <button type="button" class="effect-btn" data-effect="glow" aria-pressed="false">Glow</button>
+      <button type="button" class="effect-btn" data-effect="shadow" aria-pressed="false">Shadow</button>
+      <button type="button" class="effect-btn" data-effect="bold-shadow" aria-pressed="false">Bold Shadow</button>
+      <button type="button" class="effect-btn" data-effect="drop-shadow" aria-pressed="false">DropShadow</button>
+      <button type="button" class="effect-btn" data-effect="blur" aria-pressed="false">Blur</button>
+      <button type="button" class="effect-btn" data-effect="wave" aria-pressed="false">Wave</button>
+      <button type="button" class="effect-btn" data-effect="mask" aria-pressed="false">Mask</button>
+      <button type="button" class="effect-btn" data-effect="alpha" aria-pressed="false">Alpha</button>
+    </div>
+
+    <p id="effectStatus" class="effect-status" aria-live="polite">Hiệu ứng hiện tại: Gray</p>
+  </main>
+
+  <footer class="site-footer">CSE122 – Bài 20: Phòng thí nghiệm hiệu ứng ảnh với CSS3 &amp; SVG Filter</footer>
+
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="song" x="-20%" y="-20%" width="140%" height="140%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.015 0.06" numOctaves="1" seed="3" result="noise" />
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="14" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </defs>
+  </svg>
+
+  <script>
+    const effectImage = document.getElementById('effectImage');
+    const effectButtons = document.querySelectorAll('.effect-btn');
+    const effectStatus = document.getElementById('effectStatus');
+
+    const applyEffect = (button) => {
+      const effect = button.dataset.effect;
+
+      effectButtons.forEach((btn) => {
+        btn.classList.remove('is-active');
+        btn.setAttribute('aria-pressed', 'false');
+      });
+
+      button.classList.add('is-active');
+      button.setAttribute('aria-pressed', 'true');
+
+      effectImage.className = 'effect-image fx-' + effect;
+      effectStatus.textContent = 'Hiệu ứng hiện tại: ' + button.textContent;
+    };
+
+    effectButtons.forEach((button) => {
+      button.addEventListener('click', () => applyEffect(button));
+    });
+  </script>
+</body>
+</html>
