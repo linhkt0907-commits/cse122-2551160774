@@ -1,0 +1,54 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 36px;
+  background-color: #eef2f6;
+  font-family: "Times New Roman", Georgia, serif;
+  padding: 24px;
+}
+
+.clock-frame {
+  background-color: #000000;
+  border-radius: 28px;
+  padding: 28px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+.clock-frame img {
+  height: 92px;
+  width: auto;
+  display: block;
+}
+
+.colon.hidden {
+  visibility: hidden;
+}
+
+.greeting-card {
+  background-color: #ffffff;
+  border-radius: 24px;
+  padding: 28px 64px;
+  min-width: 420px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+}
+
+#loiChao {
+  color: #c92a2a;
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
