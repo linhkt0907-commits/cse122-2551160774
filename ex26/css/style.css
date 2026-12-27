@@ -1,0 +1,9 @@
+.club-card {
+  max-width: 720px;
+}
+
+/* Nhấn được vào nhãn của radio và checkbox */
+.form-field > label,
+.form-group > .form-label {
+  cursor: pointer;
+}
