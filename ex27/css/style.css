@@ -1,0 +1,6 @@
+/* Bootstrap 6 (CDN) lo phần giao diện; tệp này chỉ chỉnh chiều cao ảnh trong thẻ card. */
+
+.card-img-top {
+  height: 175px;
+  object-fit: cover;
+}
