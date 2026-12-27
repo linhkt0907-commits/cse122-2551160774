@@ -1,0 +1,135 @@
+:root {
+  --nen-may-tinh: #111827;
+  --nen-man-hinh: #022c22;
+  --chu-man-hinh: #4ade80;
+  --nut-so: #25313f;
+  --nut-phep: #0d6efd;
+  --nut-xoa: #dc2626;
+  --nut-bang: #16a34a;
+  --chu-nut: #f9fafb;
+  --nen-trang-web: #eef2f6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  background-color: var(--nen-trang-web);
+}
+
+.may-tinh {
+  width: 320px;
+  max-width: 100%;
+  padding: 16px;
+  background-color: var(--nen-may-tinh);
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.man-hinh {
+  margin-bottom: 14px;
+  padding: 12px 14px;
+  background-color: var(--nen-man-hinh);
+  color: var(--chu-man-hinh);
+  font-family: "Consolas", "Courier New", monospace;
+  text-align: right;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.phep-tinh {
+  min-height: 22px;
+  font-size: 16px;
+  line-height: 22px;
+  opacity: 0.85;
+  white-space: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.ket-qua {
+  min-height: 44px;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 44px;
+  white-space: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.bang-nut {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.bang-nut button {
+  height: 54px;
+  border: none;
+  border-radius: 10px;
+  color: var(--chu-nut);
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.15s ease, transform 0.08s ease;
+}
+
+.bang-nut button:hover {
+  filter: brightness(1.18);
+}
+
+.bang-nut button:active,
+.bang-nut button.bam {
+  transform: scale(0.95);
+  filter: brightness(1.3);
+}
+
+.bang-nut button:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+.nut-so {
+  background-color: var(--nut-so);
+}
+
+.nut-phep {
+  background-color: var(--nut-phep);
+}
+
+.nut-xoa {
+  background-color: var(--nut-xoa);
+}
+
+.nut-bang {
+  background-color: var(--nut-bang);
+}
+
+/* Nút số 0 kéo dài 2 cột */
+.nut-khong {
+  grid-column: span 2;
+}
+
+@media (max-width: 360px) {
+  .may-tinh {
+    padding: 12px;
+  }
+
+  .bang-nut {
+    gap: 8px;
+  }
+
+  .bang-nut button {
+    height: 48px;
+    font-size: 16px;
+  }
+}
