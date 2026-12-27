@@ -1,0 +1,154 @@
+:root {
+  --cam-dam: #c2410c;
+  --cam-hover: #9a3412;
+  --cam-vien: #fed7aa;
+  --cam-nhat: #fff7ed;
+  --nen-trang: #ffffff;
+  --chu-chinh: #292524;
+  --chu-mo: #78716c;
+  --vien-mac-dinh: #e7e5e4;
+  --do-loi: #dc2626;
+  --hong-nen: #fef2f2;
+  --xanh-ok: #16a34a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  color: var(--chu-chinh);
+  background-color: var(--cam-nhat);
+}
+
+.the-dk {
+  width: 560px;
+  max-width: 100%;
+  padding: 28px;
+  background-color: var(--nen-trang);
+  border: 1px solid var(--cam-vien);
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(194, 65, 12, 0.08);
+}
+
+.the-dk h1 {
+  margin: 0 0 4px;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--cam-dam);
+}
+
+.mo-ta {
+  margin: 0 0 18px;
+  font-size: 13px;
+  color: var(--chu-mo);
+}
+
+.truong label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--chu-chinh);
+}
+
+.truong input {
+  width: 100%;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--chu-chinh);
+  background-color: var(--nen-trang);
+  border: 2px solid var(--vien-mac-dinh);
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.truong input::placeholder {
+  color: #a8a29e;
+}
+
+.truong input:focus {
+  border-color: #fdba74;
+  box-shadow: 0 0 0 3px rgba(253, 186, 116, 0.3);
+}
+
+/* Ô nhập không hợp lệ: viền đỏ, nền hồng nhạt */
+.truong input.loi {
+  border: 2px solid var(--do-loi);
+  background-color: var(--hong-nen);
+}
+
+/* Ô nhập hợp lệ: viền xanh lá, nền trắng */
+.truong input.ok {
+  border: 2px solid var(--xanh-ok);
+  background-color: #ffffff;
+}
+
+.tb {
+  min-height: 17px;
+  margin: 5px 0 10px;
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.tb.loi {
+  color: var(--do-loi);
+}
+
+.tb.ok {
+  color: var(--xanh-ok);
+}
+
+.the-dk button[type="submit"] {
+  width: 100%;
+  margin-top: 6px;
+  padding: 11px 16px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: var(--cam-dam);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.the-dk button[type="submit"]:hover {
+  background-color: var(--cam-hover);
+}
+
+.the-dk button[type="submit"]:focus-visible {
+  outline: 3px solid #fdba74;
+  outline-offset: 2px;
+}
+
+.thong-bao {
+  min-height: 19px;
+  margin: 12px 0 0;
+  text-align: center;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--xanh-ok);
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 16px 10px;
+    align-items: flex-start;
+  }
+
+  .the-dk {
+    padding: 20px 16px;
+  }
+}
