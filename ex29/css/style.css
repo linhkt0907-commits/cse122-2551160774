@@ -1,0 +1,10 @@
+/* Bootstrap 6 (CDN) lo phần giao diện; tệp này chỉ thêm vài tinh chỉnh cho bảng và phân trang. */
+
+.table th {
+  white-space: nowrap;
+}
+
+.pagination .page-link {
+  min-width: 2.25rem;
+  text-align: center;
+}
